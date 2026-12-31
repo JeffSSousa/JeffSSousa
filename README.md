@@ -1,36 +1,57 @@
 # Hey, I'm Jefferson 👋
 
-Backend Java Developer passionate about building software that solves real problems.
+Software Engineer focused on Backend Java development, building scalable applications and solutions that solve real-world problems.
 
-💻 Currently building backend applications with Java and Spring Boot.
+💻 Building production-ready applications with Java and Spring Boot.
 
-📚 Learning microservices, messaging systems and distributed architecture.
+🏗️ Working with software architecture, REST APIs, and distributed systems.
 
-☁️ 1x AWS Certified.
+🔄 Exploring event-driven architecture and messaging with Apache Kafka.
 
-🚀 Always working on new projects and exploring better ways to build software.
+☁️ AWS Certified | Docker | CI/CD.
+
+🚀 Continuously improving my skills in software engineering and modern technologies.
 
 ---
 
 ### 🛠 Tech Stack
 
+![Java](https://img.shields.io/badge/-Java-333333?style=flat-square&logo=openjdk)
+![Spring Boot](https://img.shields.io/badge/-Spring_Boot-333333?style=flat-square&logo=springboot)
+![Spring Security](https://img.shields.io/badge/-Spring_Security-333333?style=flat-square&logo=springsecurity)
+![Spring Data JPA](https://img.shields.io/badge/-Spring_Data_JPA-333333?style=flat-square&logo=spring)
+![Hibernate](https://img.shields.io/badge/-Hibernate-333333?style=flat-square&logo=hibernate)
+![REST API](https://img.shields.io/badge/-REST_API-333333?style=flat-square)
+![Apache Kafka](https://img.shields.io/badge/-Apache_Kafka-333333?style=flat-square&logo=apachekafka)
+![JWT](https://img.shields.io/badge/-JWT-333333?style=flat-square&logo=jsonwebtokens)
+![OAuth2](https://img.shields.io/badge/-OAuth2-333333?style=flat-square)
 
-![Java](https://img.shields.io/badge/-Java-333333?style=flat-square\&logo=openjdk)
-![Spring](https://img.shields.io/badge/-Spring_Boot-333333?style=flat-square\&logo=springboot)
-![Hibernate](https://img.shields.io/badge/-Hibernate-333333?style=flat-square\&logo=hibernate)
-![JWT](https://img.shields.io/badge/-JWT-333333?style=flat-square\&logo=jsonwebtokens)
-![Docker](https://img.shields.io/badge/-Docker-333333?style=flat-square\&logo=docker)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-333333?style=flat-square\&logo=postgresql)
-![MySQL](https://img.shields.io/badge/-MySQL-333333?style=flat-square\&logo=mysql)
-![MongoDB](https://img.shields.io/badge/-MongoDB-333333?style=flat-square\&logo=mongodb)
-![AWS](https://img.shields.io/badge/-AWS-333333?style=flat-square\&logo=amazonaws)
-![JUnit](https://img.shields.io/badge/-JUnit5-333333?style=flat-square\&logo=junit5)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-333333?style=flat-square&logo=postgresql)
+![MySQL](https://img.shields.io/badge/-MySQL-333333?style=flat-square&logo=mysql)
+![MongoDB](https://img.shields.io/badge/-MongoDB-333333?style=flat-square&logo=mongodb)
+![Flyway](https://img.shields.io/badge/-Flyway-333333?style=flat-square&logo=flyway)
+
+![Docker](https://img.shields.io/badge/-Docker-333333?style=flat-square&logo=docker)
+![Docker Compose](https://img.shields.io/badge/-Docker_Compose-333333?style=flat-square&logo=docker)
+![AWS](https://img.shields.io/badge/-AWS-333333?style=flat-square&logo=amazonaws)
+![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-333333?style=flat-square&logo=githubactions)
+![CI/CD](https://img.shields.io/badge/-CI/CD-333333?style=flat-square)
+
+![JUnit 5](https://img.shields.io/badge/-JUnit5-333333?style=flat-square&logo=junit5)
 ![Mockito](https://img.shields.io/badge/-Mockito-333333?style=flat-square)
-![Git](https://img.shields.io/badge/-Git-333333?style=flat-square\&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat-square\&logo=github)
-![Maven](https://img.shields.io/badge/-Maven-333333?style=flat-square\&logo=apachemaven)
-![Postman](https://img.shields.io/badge/-Postman-333333?style=flat-square\&logo=postman)
-![Swagger](https://img.shields.io/badge/-Swagger-333333?style=flat-square\&logo=swagger)
+![Maven](https://img.shields.io/badge/-Maven-333333?style=flat-square&logo=apachemaven)
+![Swagger](https://img.shields.io/badge/-Swagger/OpenAPI-333333?style=flat-square&logo=swagger)
+![Postman](https://img.shields.io/badge/-Postman-333333?style=flat-square&logo=postman)
+
+![Git](https://img.shields.io/badge/-Git-333333?style=flat-square&logo=git)
+![GitLab](https://img.shields.io/badge/-GitLab-333333?style=flat-square&logo=gitlab)
+
+![Angular](https://img.shields.io/badge/-Angular-333333?style=flat-square&logo=angular)
+![TypeScript](https://img.shields.io/badge/-TypeScript-333333?style=flat-square&logo=typescript)
+![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat-square&logo=javascript)
+![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat-square&logo=html5)
+![CSS3](https://img.shields.io/badge/-CSS3-333333?style=flat-square&logo=css3)
+
 
 ---
 
